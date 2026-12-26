@@ -1,0 +1,55 @@
+name: gameui
+description: Flutter overlay UIs (speedometer, HUD, organisation menu, ...) drawn on top of the game.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.0.10+1
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: false
+
+  assets:
+    - assets/icons/
+    - assets/snow/
+
+  fonts:
+    - family: RexonSans
+      fonts:
+        - asset: assets/fonts/montserrat_medium.ttf
+          weight: 500
+        - asset: assets/fonts/montserrat_semibold.ttf
+          weight: 600
+        - asset: assets/fonts/montserrat_bold.ttf
+          weight: 700
+    - family: Akrobat
+      fonts:
+        - asset: assets/fonts/akrobat_bold.otf
+          weight: 700
+        - asset: assets/fonts/akrobat_extrabold.otf
+          weight: 800
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/montserrat_regular.ttf
+          weight: 400
+        - asset: assets/fonts/montserrat_medium.ttf
+          weight: 500
+        - asset: assets/fonts/montserrat_semibold.ttf
+          weight: 600
+        - asset: assets/fonts/montserrat_bold.ttf
+          weight: 700
+
+  # Makes this a Flutter *module* (add-to-app). `flutter build aar` turns it into
+  # com.rexon.gameui:flutter_release:1.0 which app/build.gradle depends on.
+  module:
+    androidX: true
+    androidPackage: com.rexon.gameui
+    iosBundleIdentifier: com.rexon.gameui
